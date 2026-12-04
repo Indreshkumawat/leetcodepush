@@ -1,8 +1,6 @@
 class Solution {
     boolean dfs(List<List<Integer>> adj,int src,int []state){
-        if(state[src] == 1){
-            return false;
-        }
+        
         if(state[src] == 2){
             return true;
         }
