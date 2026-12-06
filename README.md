@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Indreshkumawat/leetcodepush/tree/master/0463-island-perimeter) |
 | [0474-ones-and-zeroes](https://github.com/Indreshkumawat/leetcodepush/tree/master/0474-ones-and-zeroes) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Indreshkumawat/leetcodepush/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0695-max-area-of-island](https://github.com/Indreshkumawat/leetcodepush/tree/master/0695-max-area-of-island) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Indreshkumawat/leetcodepush/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0733-flood-fill](https://github.com/Indreshkumawat/leetcodepush/tree/master/0733-flood-fill) |
 | [0752-open-the-lock](https://github.com/Indreshkumawat/leetcodepush/tree/master/0752-open-the-lock) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Indreshkumawat/leetcodepush/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Indreshkumawat/leetcodepush/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/Indreshkumawat/leetcodepush/tree/master/0463-island-perimeter) |
+| [0695-max-area-of-island](https://github.com/Indreshkumawat/leetcodepush/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Indreshkumawat/leetcodepush/tree/master/0733-flood-fill) |
 | [0909-snakes-and-ladders](https://github.com/Indreshkumawat/leetcodepush/tree/master/0909-snakes-and-ladders) |
 | [0931-minimum-falling-path-sum](https://github.com/Indreshkumawat/leetcodepush/tree/master/0931-minimum-falling-path-sum) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Indreshkumawat/leetcodepush/tree/master/0207-course-schedule) |
 | [0419-battleships-in-a-board](https://github.com/Indreshkumawat/leetcodepush/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/Indreshkumawat/leetcodepush/tree/master/0463-island-perimeter) |
+| [0695-max-area-of-island](https://github.com/Indreshkumawat/leetcodepush/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Indreshkumawat/leetcodepush/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Indreshkumawat/leetcodepush/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Indreshkumawat/leetcodepush/tree/master/0841-keys-and-rooms) |
@@ -422,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Indreshkumawat/leetcodepush/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Indreshkumawat/leetcodepush/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/Indreshkumawat/leetcodepush/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/Indreshkumawat/leetcodepush/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/Indreshkumawat/leetcodepush/tree/master/0886-possible-bipartition) |
 | [1202-smallest-string-with-swaps](https://github.com/Indreshkumawat/leetcodepush/tree/master/1202-smallest-string-with-swaps) |
@@ -482,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Indreshkumawat/leetcodepush/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Indreshkumawat/leetcodepush/tree/master/0207-course-schedule) |
 | [0463-island-perimeter](https://github.com/Indreshkumawat/leetcodepush/tree/master/0463-island-perimeter) |
+| [0695-max-area-of-island](https://github.com/Indreshkumawat/leetcodepush/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Indreshkumawat/leetcodepush/tree/master/0733-flood-fill) |
 | [0752-open-the-lock](https://github.com/Indreshkumawat/leetcodepush/tree/master/0752-open-the-lock) |
 | [0785-is-graph-bipartite](https://github.com/Indreshkumawat/leetcodepush/tree/master/0785-is-graph-bipartite) |
