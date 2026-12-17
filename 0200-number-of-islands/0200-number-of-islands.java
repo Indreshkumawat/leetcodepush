@@ -1,5 +1,5 @@
 class Solution {
-     int dx[];
+    int dx[];
     int dy[];
     int m;
     int n;
@@ -13,7 +13,6 @@ class Solution {
                 dfs(grid, visited, nx, ny);
             }
         }
-
     }
     public int numIslands(char[][] grid) {
        dx = new int[] { 1, -1, 0, 0 };
