@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2956-find-common-elements-between-two-arrays](https://github.com/Indreshkumawat/leetcodepush/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Indreshkumawat/leetcodepush/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/Indreshkumawat/leetcodepush/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
+| [3146-permutation-difference-between-two-strings](https://github.com/Indreshkumawat/leetcodepush/tree/master/3146-permutation-difference-between-two-strings) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Indreshkumawat/leetcodepush/tree/master/3483-unique-3-digit-even-numbers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Indreshkumawat/leetcodepush/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Recursion
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2938-separate-black-and-white-balls](https://github.com/Indreshkumawat/leetcodepush/tree/master/2938-separate-black-and-white-balls) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Indreshkumawat/leetcodepush/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/Indreshkumawat/leetcodepush/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
+| [3146-permutation-difference-between-two-strings](https://github.com/Indreshkumawat/leetcodepush/tree/master/3146-permutation-difference-between-two-strings) |
 | [3498-reverse-degree-of-a-string](https://github.com/Indreshkumawat/leetcodepush/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Indreshkumawat/leetcodepush/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Indreshkumawat/leetcodepush/tree/master/3863-minimum-operations-to-sort-a-string) |
