@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1626-best-team-with-no-conflicts](https://github.com/Indreshkumawat/leetcodepush/tree/master/1626-best-team-with-no-conflicts) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/Indreshkumawat/leetcodepush/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1748-sum-of-unique-elements](https://github.com/Indreshkumawat/leetcodepush/tree/master/1748-sum-of-unique-elements) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/Indreshkumawat/leetcodepush/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1905-count-sub-islands](https://github.com/Indreshkumawat/leetcodepush/tree/master/1905-count-sub-islands) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Indreshkumawat/leetcodepush/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Indreshkumawat/leetcodepush/tree/master/1992-find-all-groups-of-farmland) |
