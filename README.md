@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Indreshkumawat/leetcodepush/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Indreshkumawat/leetcodepush/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Indreshkumawat/leetcodepush/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Indreshkumawat/leetcodepush/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -600,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Indreshkumawat/leetcodepush/tree/master/2256-minimum-average-difference) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/Indreshkumawat/leetcodepush/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Indreshkumawat/leetcodepush/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Indreshkumawat/leetcodepush/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Design
 |  |
 | ------- |
