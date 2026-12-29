@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Indreshkumawat/leetcodepush/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0695-max-area-of-island](https://github.com/Indreshkumawat/leetcodepush/tree/master/0695-max-area-of-island) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Indreshkumawat/leetcodepush/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0724-find-pivot-index](https://github.com/Indreshkumawat/leetcodepush/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Indreshkumawat/leetcodepush/tree/master/0733-flood-fill) |
 | [0752-open-the-lock](https://github.com/Indreshkumawat/leetcodepush/tree/master/0752-open-the-lock) |
 | [0905-sort-array-by-parity](https://github.com/Indreshkumawat/leetcodepush/tree/master/0905-sort-array-by-parity) |
@@ -599,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Indreshkumawat/leetcodepush/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/Indreshkumawat/leetcodepush/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Indreshkumawat/leetcodepush/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/Indreshkumawat/leetcodepush/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Indreshkumawat/leetcodepush/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
